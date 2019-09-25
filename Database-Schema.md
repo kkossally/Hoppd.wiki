@@ -1,3 +1,5 @@
+Users
+
 | column name     | data type | constraints      |
 |-----------------|-----------|------------------|
 | id              | integer   | not null, unique |
@@ -8,6 +10,8 @@
 | session_token   | string    | not null         |
 | created_at      | datetime  | not null         |
 
+Vendors
+
 | column name | data type | constraints                    |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -17,3 +21,12 @@
 | location_id | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
+
+Neighborhoods
+
+| column name | data type | constraints           |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
