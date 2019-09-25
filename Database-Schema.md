@@ -1,4 +1,3 @@
-Users
 | column name     | data type | constraints      |
 |-----------------|-----------|------------------|
 | id              | integer   | not null, unique |
@@ -8,5 +7,3 @@ Users
 | password_digest | string    | not null         |
 | session_token   | string    | not null         |
 | created_at      | datetime  | not null         |
-| updated_at      | datetime  | not null         |
-Trucks
