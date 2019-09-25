@@ -1,4 +1,4 @@
-Users
+### Users
 
 | column name     | data type | constraints      |
 |-----------------|-----------|------------------|
@@ -11,11 +11,11 @@ Users
 | created_at      | datetime  | not null         |
 | updated_at      | datetime  | not null         |
 
-index on username
-index on email
-index on session_token
+* index on username
+* index on email
+* index on session_token
 
-Vendors
+### Vendors
 
 | column name | data type | constraints                    |
 |-------------|-----------|--------------------------------|
@@ -28,10 +28,10 @@ Vendors
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-index on location_id
-location_id references neighborhoods
+* index on location_id
+* location_id references neighborhoods
 
-Neighborhoods
+### Neighborhoods
 
 | column name | data type | constraints           |
 |-------------|-----------|-----------------------|
@@ -41,7 +41,7 @@ Neighborhoods
 | updated_at  | datetime  | not null              |
 
 
-Checkins
+### Checkins
 
 | column name | data type | constraints           |
 |-------------|-----------|-----------------------|
@@ -54,5 +54,5 @@ Checkins
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-index on author_id, which references users
-index on vendor_id, which references vendors
+* index on author_id, which references users
+* index on vendor_id, which references vendors
