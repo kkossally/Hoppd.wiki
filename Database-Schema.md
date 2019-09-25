@@ -1,7 +1,7 @@
 Users
 | column name     | data type | constraints      |
 |-----------------|-----------|------------------|
-| id              | integer   | not null, primary key |
+| id              | integer   | not null, unique |
 | username        | string    | not null, unique |
 | email           | string    | not null, unique |
 | photo           | string    | none             |
