@@ -7,3 +7,13 @@
 | password_digest | string    | not null         |
 | session_token   | string    | not null         |
 | created_at      | datetime  | not null         |
+
+| column name | data type | constraints                    |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| name        | string    | not null                       |
+| cuisine     | string    | not null                       |
+| menu        | string    | not null                       |
+| location_id | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
