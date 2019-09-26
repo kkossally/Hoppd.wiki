@@ -12,6 +12,6 @@ Discover and share the best food trucks in New York City with this clone of Unta
 * Users can view vendors and read reviews
 ### 5. Profile (10/08/2019, 2 days)
 * Logged in users can review their activity and see their stats
-### 6. Badges (10/10/2018, 1 day)
+### 6. Badges (10/10/2019, 1 day)
 * Users have a private dashboard of their achievements
 ### 7. Production README (10/11/2019, 0.5 days)
