@@ -1,7 +1,7 @@
 Discover and share the best food trucks in New York City with this clone of Untappd. Check in, dig in, and earn badges.
 
 ### 1. Hosting on Heroku (10/01/2019, .5 days)
-### 2. New account creation, login, and guest/demo login (10/01/2018, 2.5 days)
+### 2. New account creation, login, and guest/demo login (10/01/2019, 2.5 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (check-ins/reviews)
