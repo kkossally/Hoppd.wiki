@@ -4,8 +4,8 @@ Discover and share the best food trucks in New York City with this clone of Unta
 ### 2. New account creation, login, and guest/demo login (10/01/2019, 2.5 days)
 * Users can sign up, sign in, and log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (check-ins/reviews)
-### 3. Checkins and Reviews (10/04/2019, 2 days)
+* Users can't use certain features without logging in (e.g. check-in / write reviews)
+### 3. Check-ins and Reviews (10/04/2019, 2 days)
 * Logged in users can add vendors
 * Logged in users can check in and review vendors
 ### 4. Review Feed (10/06/2019, 2 days)
