@@ -15,31 +15,35 @@
 * index on email
 * index on session_token
 
-### Vendors
+### Beers
 
 | column name | data type | constraints                    |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
 | name        | string    | not null                       |
-| cuisine     | string    | not null                       |
-| menu        | string    | not null                       |
+| style       | string    | not null                       |
+| ABV         | float     | not null                       |
+| rating      | float     | not null                       |
+| description | text      | not null                       |
 | photo       | string    | optional                       |
-| location_id | integer   | not null, foreign key          |
+| brewery_id  | integer   | not null, foreign key          |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * index on location_id
-* location_id references neighborhoods
 
-### Neighborhoods
+### Breweries
 
 | column name | data type | constraints           |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | name        | string    | not null              |
+| type        | string    | not null              |
+| location_id | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
+* location_id references locations
 
 ### Checkins
 
@@ -56,3 +60,12 @@
 
 * index on author_id, which references users
 * index on vendor_id, which references vendors
+
+### Locations
+
+| column name | data type | constraints           |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| created_at  | datetime  | not null              |
+| updated_at  | datetime  | not null              |
