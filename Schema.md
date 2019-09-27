@@ -1,3 +1,5 @@
+[Home](https://github.com/kkossally/Hoppd/wiki/Home)
+
 ### Users
 
 | column name     | data type | constraints      |
