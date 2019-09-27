@@ -1,6 +1,6 @@
 ### The components nest in the following manner:
 * Root
-* App
+ * App
 * * * NavBar
 * * * Main Component
 * * * Footer
