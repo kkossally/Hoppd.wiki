@@ -30,14 +30,14 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on location_id
+* index on brewery_id
 
 ### Breweries
 
 | column name | data type | constraints           |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| name        | string    | not null, unique      |
 | type        | string    | not null              |
 | location_id | integer   | not null              |
 | created_at  | datetime  | not null              |
@@ -50,16 +50,16 @@
 | column name | data type | constraints           |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| body        | string    | not null              |
+| body        | string    | optional              |
 | rating      | float     | not null, range .25-5 |
 | imageURL    | string    | optional              |
 | author_id   | integer   | not null, foreign key |
-| vendor_id   | integer   | not null, foreign key |
+| beer_id     | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 * index on author_id, which references users
-* index on vendor_id, which references vendors
+* index on beer_id, which references beers
 
 ### Locations
 
