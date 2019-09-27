@@ -11,8 +11,8 @@
 * DELETE /api/beers/:id - deletes a beer
 
 ### Users
-* GET /api/users - returns the user information of a displayed checkin
 * POST /api/users - sign up
+* GET /api/user - returns displays the user's profile page
 
 ### Session
 * POST /api/session - log in
