@@ -1,7 +1,5 @@
 [Home](https://github.com/kkossally/Hoppd/wiki/Home)
 
-Discover and share your favorite beers with this clone of Untappd. Check in, drink up, and earn badges.
-
 ### 1. Hosting on Heroku (10/01/2019, 1 days)
 ### 2. New account creation, login, and guest/demo login (10/02/2019, 2 days)
 * Users can sign up, sign in, and log out
