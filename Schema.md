@@ -5,7 +5,7 @@
 | id              | integer   | not null, unique |
 | username        | string    | not null, unique |
 | email           | string    | not null, unique |
-| photo           | string    | none             |
+| imageURL        | string    | none             |
 | password_digest | string    | not null         |
 | session_token   | string    | not null, unique |
 | created_at      | datetime  | not null         |
@@ -23,9 +23,9 @@
 | name        | string    | not null                       |
 | style       | string    | not null                       |
 | ABV         | float     | not null                       |
-| rating      | float     | not null                       |
+| IBU         | integer   | not null                       |
 | description | text      | not null                       |
-| photo       | string    | optional                       |
+| imageURL    | string    | optional                       |
 | brewery_id  | integer   | not null, foreign key          |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -51,8 +51,8 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | body        | string    | not null              |
-| rating      | float     | not null, range 1-5   |
-| photo       | string    | optional              |
+| rating      | float     | not null, range .25-5 |
+| imageURL    | string    | optional              |
 | author_id   | integer   | not null, foreign key |
 | vendor_id   | integer   | not null, foreign key |
 | created_at  | datetime  | not null              |
