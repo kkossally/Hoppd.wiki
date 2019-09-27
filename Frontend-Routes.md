@@ -6,17 +6,17 @@
     * Footer
 ### The following routes will render the main component and all of its constituent parts:
 * /
-* * Splash
+  * Splash
 * /login
-* * SessionForm
+  * SessionForm
 * /signup
-* * SessionForm
+  * SessionForm
 * /review-feed
-* * CheckinIndex
-* * * CheckinIndexItem
+  * CheckinIndex
+    * CheckinIndexItem
 * /beers/new
-* * BeerForm
+  * BeerForm
 * /beers/:beerId
-* * BeerShow
+  * BeerShow
 * /beers/:beerId/checkin
-* * CheckinForm
+  * CheckinForm
