@@ -1,3 +1,5 @@
+[Home](https://github.com/kkossally/Hoppd/wiki/Home)
+
 ``` js
 {
   entities: {
