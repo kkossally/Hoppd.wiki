@@ -1,9 +1,9 @@
 ### The components nest in the following manner:
 * Root
- * App
-* * * NavBar
-* * * Main Component
-* * * Footer
+  * App
+    * NavBar
+    * Main Component
+    * Footer
 ### The following routes will render the main component and all of its constituent parts:
 * /
 * * Splash
