@@ -1,4 +1,4 @@
-Welcome to the Unwrappd wiki!
+Welcome to the Hoppd wiki!
 
 [Backend Routes](https://github.com/kkossally/Hoppd/wiki/Backend-Routes)
 
