@@ -27,7 +27,6 @@
 | ABV         | float     | not null                       |
 | IBU         | integer   | not null                       |
 | description | text      | not null                       |
-| imageURL    | string    | optional                       |
 | brewery_id  | integer   | not null, foreign key          |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
