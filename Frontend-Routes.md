@@ -9,17 +9,22 @@ The components nest in the following manner:
 
 The following routes will render the main component and all of its constituent parts:
 * /
-  * Splash
+  * Splash (if not logged in)
+  * review-feed (if logged in)
+    * CheckinIndex
+      * CheckinIndexItem
+
 * /login
   * SessionForm
+
 * /signup
   * SessionForm
-* /review-feed
-  * CheckinIndex
-    * CheckinIndexItem
+
 * /beers/new
   * BeerForm
+
 * /beers/:beerId
   * BeerShow
+
 * /beers/:beerId/checkin
   * CheckinForm
