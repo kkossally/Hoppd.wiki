@@ -7,16 +7,19 @@
         1: {
           id: 1,
           username: 'gwen_brooks',
+          imageURL: null,
           checkinIds: [1,2,6]
         },
         7: {
           id: 7,
           username: 'dante_alighieri',
+          imageURL: null,
           checkinIds: [5]
         },
         16: {
           id: 16,
           username: 'julian_barnes',
+          imageURL: null,
           checkinIds: [1,4,8,9]
         }
       },
@@ -28,7 +31,6 @@
           ABV: 8.5,
           IBU: 26,
           description: "It uses three different kinds of yeast to produce a unique flavor."
-          imageURL: "https://pinkelephants.com/photo/100",
           breweryId: 9,
           checkinIds: [1]
         }
