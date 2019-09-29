@@ -7,19 +7,16 @@
         1: {
           id: 1,
           username: 'gwen_brooks',
-          imageURL: "https://bronzeville.com/photo/1",
           checkinIds: [1,2,6]
         },
         7: {
           id: 7,
           username: 'dante_alighieri',
-          imageURL: "https://inferno.com/photo/7",
           checkinIds: [5]
         },
         16: {
           id: 16,
           username: 'julian_barnes',
-          imageURL: "https://flaubertparrot.com/photo/16",
           checkinIds: [1,4,8,9]
         }
       },
