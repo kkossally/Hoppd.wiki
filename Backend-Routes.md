@@ -14,7 +14,7 @@
 
 ### Users
 * POST /api/users - sign up
-* GET /api/user - returns displays the user's profile page
+* GET /api/users/:id - displays the user's profile page
 
 ### Session
 * POST /api/session - log in
