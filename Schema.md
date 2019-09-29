@@ -7,7 +7,7 @@
 | id              | integer   | not null, unique |
 | username        | string    | not null, unique |
 | email           | string    | not null, unique |
-| imageURL        | string    | none             |
+| imageURL        | string    | optional         |
 | password_digest | string    | not null         |
 | session_token   | string    | not null, unique |
 | created_at      | datetime  | not null         |
