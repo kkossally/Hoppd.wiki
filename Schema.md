@@ -40,11 +40,9 @@
 | id          | integer   | not null, primary key |
 | name        | string    | not null, unique      |
 | type        | string    | not null              |
-| location_id | integer   | not null              |
+| locale      | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
-
-* location_id references locations
 
 ### Checkins
 
@@ -56,17 +54,20 @@
 | imageURL    | string    | optional              |
 | author_id   | integer   | not null, foreign key |
 | beer_id     | integer   | not null, foreign key |
+| location_id | integer   | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
 * index on author_id, which references users
 * index on beer_id, which references beers
+* index on location_id, which references locations
 
 ### Locations
 
 | column name | data type | constraints           |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| name        | string    | not null              |
+| lat         | float     | not null              |
+| lng         | float     | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
