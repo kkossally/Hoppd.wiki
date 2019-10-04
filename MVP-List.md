@@ -7,7 +7,7 @@
 * Users can't use certain features without logging in (e.g. check-in / add beers)
 ### 3. Drinks CRUD (10/04/2019, 2 days)
 * Logged in users can visit the show page for particular beers
-* Logged in users can create not already listed
+* Logged in users can create beers not already listed
 * Logged in users can update and remove beers that they added
 ### 4. Check-ins and Reviews (10/06/2019, 2 days)
 * Logged in users can check in and review beers
